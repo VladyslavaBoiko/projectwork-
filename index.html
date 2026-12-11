@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфоліо</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #2B0811;
+            color: #FBF6EE;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+            gap: 16px;
+        }
+
+        header, main, footer {
+            background-color: #4A0E1E;
+            border: 2px solid #F3E5D8;
+            border-radius: 8px;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            padding: 24px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        main {
+            flex: 1;
+            min-height: 450px;
+            padding: 30px;
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        .info-wrapper {
+            width: 55%;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .credo-heading {
+            font-size: 1.05rem;
+            color: #F3E5D8;
+        }
+
+        .info-block {
+            flex: 1;
+            border: 1.5px solid #F3E5D8;
+            border-radius: 6px;
+            padding: 20px;
+            background-color: #3A0A17;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            line-height: 1.5;
+        }
+
+        footer {
+            height: 55px;
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            color: rgba(251, 246, 238, 0.55);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Портфоліо</h1>
+    </header>
+
+    <main>
+        <div class="info-wrapper">
+            <p class="credo-heading">Моє життєве кредо</p>
+            <div class="info-block">
+                <p>• <b>Ім'я:</b> Бойко Владислава</p>
+                <p>• <b>Дата народження:</b> 03.08.2009</p>
+                <p>• <b>Місце навчання:</b> Ніжинський ліцей ніжинської міської ради при НДУ ім М. Гоголя</p>
+                <p>• <b>Хобі:</b> люблю малювати і проводити час з друзями та родиною</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        © 2026
+    </footer>
+
+</body>
+</html>
+
