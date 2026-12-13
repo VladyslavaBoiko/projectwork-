@@ -44,11 +44,11 @@
         }
 
         main {
-            flex: 1;
-            min-height: 450px;
             padding: 30px;
             display: flex;
-            justify-content: flex-start;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 30px;
         }
 
         .info-wrapper {
@@ -64,7 +64,7 @@
         }
 
         .info-block {
-            flex: 1;
+            height: fit-content;
             border: 1.5px solid #F3E5D8;
             border-radius: 6px;
             padding: 20px;
@@ -73,6 +73,19 @@
             flex-direction: column;
             gap: 10px;
             line-height: 1.5;
+        }
+
+        .photo-area {
+            width: 45%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .photo-area img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+            border: 1.5px solid #F3E5D8;
         }
 
         footer {
@@ -94,7 +107,7 @@
 
     <main>
         <div class="info-wrapper">
-            <p class="credo-heading">Моє життєве кредо</p>
+            <p class="credo-heading">моє життєве кредо</p>
             <div class="info-block">
                 <p>• <b>Ім'я:</b> Бойко Владислава</p>
                 <p>• <b>Дата народження:</b> 03.08.2009</p>
@@ -102,6 +115,7 @@
                 <p>• <b>Хобі:</b> люблю малювати і проводити час з друзями та родиною</p>
             </div>
         </div>
+        <div class="photo-area"></div>
     </main>
 
     <footer>
@@ -110,4 +124,3 @@
 
 </body>
 </html>
-
